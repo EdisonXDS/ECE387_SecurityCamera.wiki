@@ -8,6 +8,9 @@ The sensor I used is pixy2 camera and servo motor. In usual, the camera can be t
 
 **Circuit:**
 ![](https://github.com/EdisonXDS/ECE387_SecurityCamera/blob/master/2.PNG)
+
+**Code:**
+
 **Cost:**
 
 Pixy2: 59.99$

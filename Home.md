@@ -23,3 +23,6 @@ Servo motor: 12$
 
 **Total: 106.99$**
   
+Video Link:
+
+https://www.youtube.com/watch?v=A_MdftntdaY

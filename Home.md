@@ -7,8 +7,7 @@ Most of gym use security camera and entrance guard card separately. It increases
 The sensor I used is pixy2 camera and servo motor. In usual, the camera can be the CCTV and it can record the video. In addition, it can be used as entrance guard. The only thing you need to is scan your card against the camera, then the door will be opened.
 
 **Circuit:**
-https://github.com/EdisonXDS/ECE387_SecurityCamera/blob/master/2.PNG
-
+![](https://github.com/EdisonXDS/ECE387_SecurityCamera/blob/master/2.PNG)
 **Cost:**
 
 Pixy2: 59.99$

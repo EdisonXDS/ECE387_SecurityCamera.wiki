@@ -21,5 +21,5 @@ Arduino: 35.00$
 
 Servo motor: 12$
 
-Total: 106.99$
+**Total: 106.99$**
   
